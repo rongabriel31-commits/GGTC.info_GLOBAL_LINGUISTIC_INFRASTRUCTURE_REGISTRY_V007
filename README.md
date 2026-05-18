@@ -1,0 +1,2 @@
+# GGTC.info_GLOBAL_LINGUISTIC_INFRASTRUCTURE_REGISTRY_V007
+Canonical Global Linguistic Infrastructure Registry 
